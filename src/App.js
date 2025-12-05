@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Wehhhasd
+          This is sample
         </a>
       </header>
     </div>
